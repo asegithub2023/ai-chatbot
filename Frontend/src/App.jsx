@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import Chat from "./Chat";
 
-const API_URL = "http://localhost:8000/chat";
+const API_URL = "https://ai-chatbot-backend-085f.onrender.com/chat";
 
 function App() {
   const [messages, setMessages] = useState([
